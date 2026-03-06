@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body{
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+nav{
+    background: #1e293b;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h2{
+    font-size: 22px;
+}
+
+.auth-buttons button{
+    padding: 6px 12px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-buttons button:hover{
+    background: #2563eb;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #38bdf8;
+}
+
+.Home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+    background: linear-gradient(to right, #e0f2fe, #f8fafc);
+}
+
+.home-text{
+    max-width: 500px;
+}
+
+.home-text h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.home-text p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.home-text button{
+    padding: 10px 20px;
+    border: none;
+    background: #1e40af;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-text button:hover{
+    background: #1d4ed8;
+}
+
+.About{
+    padding: 60px;
+    background: white;
+    text-align: center;
+}
+
+.About h2{
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.About p{
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.Contact{
+    padding: 70px 20px;
+    background: linear-gradient(135deg,#fdf6ec,#eef5ff);
+    text-align: center;
+}
+
+.Contact h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #5a3e2b;
+}
+
+.Contact p{
+    color: #6b6b6b;
+    margin-bottom: 30px;
+}
+
+.Contact form{
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.Contact input,
+.Contact textarea{
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.Contact input:focus,
+.Contact textarea:focus{
+    border-color: #c8a97e;
+    box-shadow: 0 0 5px rgba(200,169,126,0.3);
+}
+
+.Contact textarea{
+    height: 120px;
+    resize: none;
+}
+
+.Contact button{
+    padding: 12px;
+    background: #c8a97e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.Contact button:hover{
+    background: #a8895f;
+}
